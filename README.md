@@ -65,8 +65,8 @@ Ağ iletişimi ve sohbet kuralları `ChatApp.Core` içindedir; iki form uygulama
 Her istemci için ayrı bir `async` döngü çalışır ve olaylar arayüze `BeginInvoke` ile aktarılır.
 
 ## Ekran Görüntüleri
-![Sunucu ve istemciler](docs/ekran1.png)
-![Sohbet penceresi](docs/ekran2.png)
+![Sunucu ve istemciler](ChatApp/ekran1.png)
+![Sohbet penceresi](ChatApp/ekran2.png)
 
 ## Bilinen Sınırlamalar / Geliştirme Notları
 - İletişim şifreli değildir (düz TCP); yalnızca ders kapsamında, güvenilir yerel ağda kullanılmalıdır.
